@@ -1,4 +1,4 @@
-** Siwoon's Trouble shooting**
+**Siwoon's Trouble shooting**
 
 ## 1. Redux persist
 

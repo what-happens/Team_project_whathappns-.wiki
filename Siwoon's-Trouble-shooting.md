@@ -6,6 +6,7 @@
 
 이 문제를 해결하기 위해 로그인 상태를 어디에든 저장하고 관리해야겠다고 생각했고, Redux Persist를 활용하여 자동으로 로그인 상태를 localStorage에 저장하도록 수정하였습니다. 이를 통해 로그인 상태를 지속적으로 유지할 수 있게 되었습니다.
 
+
 ```js
 import { configureStore, combineReducers } from "@reduxjs/toolkit";
 import {

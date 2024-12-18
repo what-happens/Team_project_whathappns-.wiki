@@ -1,6 +1,6 @@
-**# Siwoon's Trouble shooting**
+** Siwoon's Trouble shooting**
 
-1. Redux persist
+## 1. Redux persist
 
 해당 프로젝트는 로그인이 되어야 서비스를 이용 가능하기 때문에 redux를 활용하여 로그인 상태를 전역으로 관리하게끔 코드를 작성하였지만
 리다이렉트 되는 경우 로그인 상태가 초기화 되어버리는 현상을 발견하였습니다.

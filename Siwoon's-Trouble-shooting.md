@@ -8,7 +8,7 @@
 해당 문제를 해결하기 위해 로그인 상태를 어디든 저장하고 관리해야겠다 생각했고 redux persist 를 활용하여
 자동으로 로그인 상태를 localStorage에 저장하게 하여 로그인 상태를 지속하게끔 수정하였습니다.
 
-```
+```js
 import { createSlice } from "@reduxjs/toolkit";
 
 const initialState = {

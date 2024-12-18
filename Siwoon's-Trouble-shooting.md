@@ -9,30 +9,47 @@
 자동으로 로그인 상태를 localStorage에 저장하게 하여 로그인 상태를 지속하게끔 수정하였습니다.
 
 ```js
-import { createSlice } from "@reduxjs/toolkit";
+import { configureStore, combineReducers } from "@reduxjs/toolkit";
+import {
+  persistStore,
+  persistReducer,
+  FLUSH,
+  REHYDRATE,
+  PAUSE,
+  PERSIST,
+  PURGE,
+  REGISTER,
+} from "redux-persist";
+import storage from "redux-persist/lib/storage";
+import authReducer from "../authSlice";
+import quizReducer from "../quizSlice";
+import learnReducer from "../learnSlice";
 
-const initialState = {
-  isLoggedIn: false,
-  user: null,
-};
-
-const authSlice = createSlice({
-  name: "auth",
-  initialState,
-  reducers: {
-    login: (state, action) => {
-      state.isLoggedIn = true;
-      state.user = action.payload.user;
-    },
-    logout: (state) => {
-      state.isLoggedIn = false;
-      state.user = null;
-      localStorage.removeItem("persist:root");
-    },
-  },
+const rootReducer = combineReducers({
+  auth: authReducer,
+  quiz: quizReducer,
+  learn: learnReducer,
 });
 
-export const { login, logout } = authSlice.actions;
-export default authSlice.reducer;
+const persistConfig = {
+  key: "root",
+  version: 1,
+  storage,
+  whitelist: ["auth"],
+};
+
+const persistedReducer = persistReducer(persistConfig, rootReducer);
+
+export const store = configureStore({
+  reducer: persistedReducer,
+  middleware: (getDefaultMiddleware) =>
+    getDefaultMiddleware({
+      serializableCheck: {
+        ignoredActions: [FLUSH, REHYDRATE, PAUSE, PERSIST, PURGE, REGISTER],
+      },
+    }),
+});
+
+export const persistor = persistStore(store);
 
 ```

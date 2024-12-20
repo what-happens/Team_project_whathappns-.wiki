@@ -52,7 +52,7 @@
 
 ### 챗봇 기능 구현
   * Markedowon 형식 응답 데이터를 Marked pakage를 사용하여 Parsing
-  * 출저 삭제 , 질문자의 기본 상태를 고려한 Prompt를 구성하여 Query String 을 통해 전송
+  * 출처 삭제 , 질문자의 기본 상태를 고려한 Prompt를 구성하여 Query String 을 통해 전송
   * 응답 지연 시 로딩 상태를 확인하여 '답변중' 메세지 , 응답 후 메세지 변경
   * 응답 실패시 error 메세지 , 에러메세지 삭제 버튼 구현
   * API 연동

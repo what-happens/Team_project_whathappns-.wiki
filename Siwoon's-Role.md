@@ -37,7 +37,7 @@
 * 회원탈퇴 기능
   * API 연동
 * Firebase 초기 연동
-  * 구글 SNS 로그인 구현
+  * 로그인 , 로그아웃 auth 기능
 * Redux
   * Redux store 에 로그인 상태 저장
   * Redux Persist 를 사용하여 로그인 상태 Local Storage 에 저장

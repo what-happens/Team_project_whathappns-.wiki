@@ -1,13 +1,14 @@
 # Siwoon's Role
 
 
-**UI/UX 개선 📱**
 
+
+**UI/UX 📱**
 ### 프로젝트 디자인 기획 및 구현
 * 프로젝트 전체 UI 디자인 기획 및 제작
   * Font 지정 / 컨셉 color 지정 / 레이아웃 구성 / 콘텐츠 구성 / Figma 제작 / 이미지 소스 수집 및 적용
-
 * Markup / Styling 작업:
+
   * 홈페이지 (무한 스크롤 배너 구현)
   * 로그인 페이지 (반응형)
   * 회원가입 페이지 (반응형)
@@ -68,3 +69,8 @@
 * API 연동
 * Clear Data를 활용하여 progress / stamp 추가 기능
 * user data 를 활용하여 page 동적 랜더링
+
+** 그 외 **
+
+* GCP VM 활용한 FRONT SERVER 제작 및 배포 작업 
+

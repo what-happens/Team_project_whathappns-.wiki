@@ -2,7 +2,7 @@
 
 * study : 학습 라우팅 페이지
 * StudyLanding : 학습 랜딩 페이지
-* StudyStage : 학습 스테이지 별 레벨 랜딩 페이지
+* StudyStage : 학습 스테이지 상세 페이지(스테이지 별 레벨 소개)
 * StudyContents : 학습내용 페이지
 * StudyFinish : 학습 완료 페이지
 

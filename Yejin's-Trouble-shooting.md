@@ -21,6 +21,7 @@ URL 파라미터는 페이지를 새로고침하거나, 탭 간 이동을 해도
    
 URL 파라미터에 stage_id와 level_id의 정보를 담고, REACT의 useParms을 이용해 URL에서 stage_id와 level_id 정보를 받았습니다.
 stage_id와 level_id를 이용해 학습 내용 데이터를 불러와 페이지에 랜딩함으로 새로운 탭을 열어도 같은 URL 주소면 사용자가 원하는 페이지를 공유, 저장할 수 있게 됩니다.
+<hr/>
 
 # 💄 styled-components ThemeProvider 사용
 모바일과 웹 스타일을 나누는 미디어 쿼리 부분에서 반복되는 작업들이 많습니다.   

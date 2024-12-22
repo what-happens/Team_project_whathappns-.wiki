@@ -20,7 +20,7 @@
 
 * StudyStage 페이지 스타일링 및 마크업
 
-### 구현 기능
+구현 기능
 
 1. React Router의 useParams 사용
 2. URL 파라미터에서 stage_id를 받아 사용자가 선택한 스테이지 데이터를 동적으로 렌더링.

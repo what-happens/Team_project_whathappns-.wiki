@@ -83,4 +83,5 @@
 
 ### Protected Route
 * Redux Store에서 로그인 상태와 현재 URL을 확인하여 로그인이 되지 않은경우 Login page로 리다이렉트 하는 기능
+* Redux Store에서 로그인 상태와 현재 URL을 확인하여 로그인 상태인 경우 mainpage로 리다이렉트 하는 기능
 
